@@ -24,24 +24,20 @@ Me considero una persona responsable, perseverante y con interés por aprender n
 ## 🛠️ Tecnologías y herramientas
 
 ### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" />
 
 ### Backend y programación
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=python" />
 
 ### Bases de datos
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=postgres" />
 
 ### Herramientas
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
 
 ---
 
@@ -73,9 +69,11 @@ En esta sección iré incorporando mis proyectos y trabajos más destacados.
 
 ## 📫 Contacto
 
-- **Email:** dylanalmaras72@gmail.com
-- **LinkedIn:** [linkedin.com/in/dylanalmaras](https://www.linkedin.com/in/dylanalmaras)
-
----
+<a href="https://www.linkedin.com/in/dylanalmaras/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:dylanalmaras72@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 ⭐ Gracias por visitar mi perfil. ¡Siempre estoy dispuesto a aprender y participar en nuevos proyectos!
